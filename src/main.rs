@@ -22,7 +22,7 @@ enum AsyncError {
 
 /// Command-line arguments passed to the application.
 #[derive(Parser, Debug)]
-#[command(version, about)]
+#[command(version, about, name = "RuFetch")]
 struct Cli {
     /// Write to a file instead of stdout
     #[clap(short, long)]
